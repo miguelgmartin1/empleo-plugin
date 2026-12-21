@@ -15,7 +15,8 @@ Las skills aprenden por dos vías, separadas a propósito porque este repositori
    - agrupa por skill y descarta lo puntual (una sola vez y sin ser un error claro);
    - redacta el cambio en el `SKILL.md`, en términos generales y sin ningún dato personal;
    - añade un caso de prueba sintético en `tests/evals/` que reproduce el fallo;
-   - abre un pull request con el feedback que lo motiva, resumido y anonimizado.
+   - pasa `scripts/guarda_privacidad.py --privado <lista>` con el nombre, el correo, las empresas y el CV sacados del repositorio privado, y no abre nada si falla;
+   - abre un pull request con el feedback que lo motiva, resumido y anonimizado. En el PR vuelve a pasar la guarda, con el secreto `TERMINOS_PRIVADOS`.
 4. **Revisión humana.** Miguel fusiona o descarta. Nada cambia en las skills sin ese paso.
 
 ## Reglas

@@ -47,4 +47,10 @@ python3 -m pytest -q
 claude plugin validate .
 ```
 
+## Privacidad
+
 No hay datos personales en este repositorio: los datos viven en la app, detrás de su control de acceso.
+
+El job `privacidad` de Actions lo comprueba en cada push y cada pull request con `scripts/guarda_privacidad.py`. Busca, sin tildes ni mayúsculas, los términos del secreto `TERMINOS_PRIVADOS` (uno por línea: nombre y apellidos, correo, empresas y centros) y cualquier frase de 6 palabras seguidas de las líneas largas (texto del CV). Si encuentra algo, falla y dice el fichero y la línea, nunca el término. Si el secreto falta, también falla.
+
+No pongas en el secreto palabras genéricas («Madrid», «farmacia»): bloquearían textos normales.
