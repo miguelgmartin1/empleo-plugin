@@ -48,3 +48,7 @@ claude plugin validate .
 ```
 
 No hay datos personales en este repositorio: los datos viven en la app, detrás de su control de acceso.
+
+## Licencia
+
+Todos los derechos reservados (ver [LICENSE](LICENSE)). Se puede instalar para uso personal; copiarlo, redistribuirlo o listarlo en marketplaces de skills necesita permiso del autor.
