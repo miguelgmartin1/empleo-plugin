@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mi-dia": {
+      "type": "http",
+      "url": "https://mi-dia-mcp.miguelgmartin1.workers.dev/mcp"
+    }
+  }
+}

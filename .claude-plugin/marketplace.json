@@ -1,0 +1,12 @@
+{
+  "name": "empleo-mi-dia",
+  "description": "Kit de búsqueda de empleo para Claude: conector con la app Mi día y skills para evaluar ofertas, adaptar el CV y preparar entrevistas",
+  "owner": { "name": "miguelgmartin1" },
+  "plugins": [
+    {
+      "name": "empleo",
+      "source": "./plugins/empleo",
+      "description": "Evalúa ofertas, adapta el CV sin inventar nada, escribe cartas y prepara entrevistas, con los datos de la app Mi día"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "empleo",
+  "displayName": "Empleo",
+  "description": "Evalúa ofertas, adapta el CV sin inventar nada, escribe cartas y prepara entrevistas, con los datos de la app Mi día",
+  "author": { "name": "miguelgmartin1" },
+  "repository": "https://github.com/miguelgmartin1/empleo-plugin",
+  "keywords": ["empleo", "cv", "entrevista", "farma"]
+}
