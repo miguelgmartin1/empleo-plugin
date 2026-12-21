@@ -20,3 +20,10 @@ description: Repasa una entrevista ya hecha o un rechazo: qué preguntaron, qué
 
 - Sin dramatizar: qué se puede aprender y si hay algo que cambiar en el CV o en el tipo de ofertas.
 - Si se repite el patrón en varias candidaturas (mismo tipo de puesto, misma fase), dilo y sugiere ajustar «Qué busco» en la app.
+
+## Preferencias y feedback
+
+- Antes de empezar, aplica las `preferencias` que devuelve `empleo_dossier` (tono, palabras que no usa, formato). Mandan sobre lo que dice esta skill, salvo las reglas de no inventar y no enviar.
+- Si la persona corrige algo, dice que algo no le gusta o pide hacerlo de otra forma, propón guardarlo con `empleo_guardar_feedback`: qué skill, qué pasó, qué quiere en su lugar y un ejemplo corto de antes y después. Si es un gusto suyo (tono, palabras, formato), márcalo como `preferencia` para que se aplique desde la próxima vez. Si es un fallo del procedimiento, como `error`. Si es una idea, como `idea`.
+- Al terminar una tarea larga (un CV, una carta, una preparación de entrevista), pregunta en una línea si cambiaría algo. Si dice que no, no insistas.
+- No guardes en el feedback datos de terceros ni información confidencial.

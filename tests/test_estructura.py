@@ -7,6 +7,7 @@ PLUGIN = RAIZ / "plugins" / "empleo"
 HERRAMIENTAS = {
     "empleo_buscar_ofertas", "empleo_dossier", "empleo_historias",
     "empleo_guardar_documento", "empleo_actualizar_candidatura", "empleo_guardar_historia",
+    "empleo_guardar_feedback",
 }
 
 
@@ -38,3 +39,10 @@ def test_skills_con_frontmatter_valido():
             assert (d / ref).exists(), f"{d.name}: falta {ref}"
         for h in re.findall(r"`(empleo_\w+)`", texto):
             assert h in HERRAMIENTAS, f"{d.name}: herramienta desconocida {h}"
+
+
+def test_todas_las_skills_recogen_feedback():
+    for d in (PLUGIN / "skills").iterdir():
+        texto = (d / "SKILL.md").read_text(encoding="utf-8")
+        assert "empleo_guardar_feedback" in texto, d.name
+        assert "preferencias" in texto, d.name

@@ -41,3 +41,10 @@ Cada versión sale del CV base. Se puede reordenar, resumir, cambiar el vocabula
 - Mantén las fechas, los nombres de empresas y los títulos exactamente como en el CV base (en inglés, traducidos sin cambiar su significado).
 - Sin foto, edad ni estado civil salvo que estén en la plantilla y ella los quiera.
 - No envíes el CV a ningún sitio: lo envía ella.
+
+## Preferencias y feedback
+
+- Antes de empezar, aplica las `preferencias` que devuelve `empleo_dossier` (tono, palabras que no usa, formato). Mandan sobre lo que dice esta skill, salvo las reglas de no inventar y no enviar.
+- Si la persona corrige algo, dice que algo no le gusta o pide hacerlo de otra forma, propón guardarlo con `empleo_guardar_feedback`: qué skill, qué pasó, qué quiere en su lugar y un ejemplo corto de antes y después. Si es un gusto suyo (tono, palabras, formato), márcalo como `preferencia` para que se aplique desde la próxima vez. Si es un fallo del procedimiento, como `error`. Si es una idea, como `idea`.
+- Al terminar una tarea larga (un CV, una carta, una preparación de entrevista), pregunta en una línea si cambiaría algo. Si dice que no, no insistas.
+- No guardes en el feedback datos de terceros ni información confidencial.
