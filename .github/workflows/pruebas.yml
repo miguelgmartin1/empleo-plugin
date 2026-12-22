@@ -5,10 +5,24 @@ permissions:
 jobs:
   pruebas:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install pytest
       - run: python -m pytest -q
+  privacidad:
+    # Falla si el repositorio contiene un dato personal de la lista privada.
+    # La lista está en el secreto TERMINOS_PRIVADOS y nunca se imprime.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python scripts/guarda_privacidad.py
+        env:
+          PRIVADO: ${{ secrets.TERMINOS_PRIVADOS }}
